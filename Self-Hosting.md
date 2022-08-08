@@ -37,7 +37,7 @@ You'll most likely want to [create a virtualenv](https://docs.python.org/3/libra
 ```
 python3 -m venv virtualenv
 ```
-Ensure you active the environment via `source venv/bin/activate`.
+Ensure you activate the environment via `source venv/bin/activate`.
 
 Once done, ensure you install requirements:
 ```
