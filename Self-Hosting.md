@@ -25,7 +25,7 @@ For RHEL-based distributions (i.e. CentOS/Fedora):
 dnf install libpq-devel python3-devel postgresql-server
 ```
 
-For Arch Linux (Additional configuration may be required after install. Check the [Wiki](https://wiki.archlinux.org/title/PostgreSQL#Installation)):
+For Arch Linux (Additional configuration may be required after install. Check the [Arch Wiki](https://wiki.archlinux.org/title/PostgreSQL#Installation)):
 ```
 pacman -S postgresql-libs postgresql
 ```
