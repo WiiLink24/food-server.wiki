@@ -1,11 +1,11 @@
 If you decide to self-host, you will need a basic understanding of Python as well as Python 3. Having familiarity with databases will also assist.
 
-### Setting up Postgres
+## Setting up Postgres
 We recommend using [PostgreSQL](https://postgresql.org) for the database, as this is tested, and the recommended configuration. Installation of `libpq` or an equivalent is required to sate `food-server`'s requirement of `psycopg2`. While others will likely work as [SQLAlchemy](https://www.sqlalchemy.org) is used, we will not provide support for such configurations.
 
 As such, you may wish to install a tool such as [pgAdmin](https://www.pgadmin.org/) to easily make database changes.
 
-#### macOS
+### macOS
 Assuming you use [Homebrew](https://brew.sh), run the following:
 ```
 brew install postgresql
@@ -13,7 +13,7 @@ brew install postgresql
 
 To start PostgreSQL temporarily, you can run `brew services run postgresql`. For more information on services via Homebrew, run `brew services --help`.
 
-#### Linux
+### Linux
 
 On Debian-based distributions:
 ```
@@ -27,7 +27,7 @@ dnf install libpq-devel python3-devel postgresql-server
 
 Many package managers will start PostgreSQL automatically. Typically, you can run `systemctl start postgresql` to ensure this. Refer to your distribution's documentation for further information.
 
-### Setting up the development environment
+## Setting up the development environment
 You'll most likely want to [create a virtualenv](https://docs.python.org/3/library/venv.html) to install things. For example:
 ```
 python3 -m venv virtualenv
@@ -43,7 +43,7 @@ pip3 install python-dotenv
 
 You will need to copy `config-example.py` to `config.py` and edit accordingly.
 
-### Starting food-server
+## Starting food-server
 Run in development mode, and enjoy!
 ```
 flask run --host :: --port 80
